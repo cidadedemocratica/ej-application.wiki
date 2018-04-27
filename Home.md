@@ -80,8 +80,14 @@ sudo docker-compose -f docker/local/start.yml up -d
 
     ```bash
     git fetch origin
+
+    git checkout base
+    git pull origin base
+
     git checkout base_test
     git pull origin base_test
+
+    git merge base
     ```
 1. Crie o commit com a mudança nas dependências;
 1. Verifique a instalação da(s) nova(s) dependência(s):
@@ -94,12 +100,18 @@ sudo docker-compose -f docker/local/start.yml up -d
 ### Atualizações no `requirementes/production.txt`
 
 1. Confirme o desejo de modificação com o time de desenvolvimento, visto que as atualizações irão perpetuar em todos os ambientes de produção/homologação quando estes forem atualizados;
-1. Garanta que esteja na última versão da _branch_ `base_production`:
+1. Garanta que esteja na última versão da _branch_ `base_production` e sincronizada com a _branch_ `base`:
 
     ```bash
     git fetch origin
+
+    git checkout base
+    git pull origin base
+
     git checkout base_production
     git pull origin base_production
+
+    git merge base
     ```
 1. Crie o commit com a mudança nas dependências;
 1. Verifique a instalação da(s) nova(s) dependência(s):
