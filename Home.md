@@ -19,6 +19,91 @@
                 1. `ej-nginx:latest`: Copia os arquivos estáticos de `ej-server:latest` para seu ambiente nginx.
 
 
+## _Cleanup_
+
+### _Full Cleanup_
+
+**ALERTA! Isso irá limpar TUDO que tange aos serviços Docker! Faça apenas se tiver CERTEZA de que tudo que possui de Docker ( incluindo de outros sistemas ) é dispensável!**
+
+1. Pare todos os _containers_:
+
+    ```bash
+    sudo docker stop `sudo docker ps -a -q`
+    ```
+1. Remova todos os _containers_:
+
+    ```bash
+    sudo docker rm `sudo docker ps -a -q`
+    ```
+1. Remova todas as imagens _dangling_:
+
+    ```bash
+    sudo docker rmi `sudo docker images -a -q -f "dangling=true"`
+    ```
+1. Remova todas as imagens:
+
+    ```bash
+    sudo docker rmi `sudo docker images -a -q`
+    ```
+1. Limpe as redes:
+
+    ```bash
+    sudo docker network prune
+    ```
+1. Limpe os volumes:
+
+    ```bash
+    sudo docker volume prune
+    ```
+
+### Através de Investigação
+
+1. Liste os _containers_:
+
+    ```bash
+    sudo docker ps
+    ```
+1. Pare todos os _containers_ do `ejplatform`:
+
+    ```bash
+    sudo docker stop <CONTAINER ID>
+    ```
+1. Remova todos os _containers_ do `ejplatform`:
+
+    ```bash
+    sudo docker rm <CONTAINER ID>
+    ```
+1. Liste as imagens:
+
+    ```bash
+    sudo docker images
+    ```
+1. Remova todas as imagens do `ejplatform`:
+
+    ```bash
+    sudo docker rmi <IMAGE ID>
+    ```
+1. Liste as redes:
+
+    ```bash
+    sudo docker network ls
+    ```
+1. Remova todas as redes do `ejplatform`:
+
+    ```bash
+    sudo docker network rm <NETWORK ID>
+    ```
+1. Liste os volumes:
+
+    ```bash
+    sudo docker volume ls
+    ```
+1. Remova todos os volumes do `ejplatform`:
+
+    ```bash
+    sudo docker volume rm <VOLUME NAME>
+    ```
+
 ## Ambiente Local
 
 ### Subir ambiente sem iniciar serviços `django`
