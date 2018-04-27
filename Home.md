@@ -3,7 +3,7 @@
 ## Resumo das mudanças
 
 * O diretório `compose` foi atualizado e substituido para `docker`;
-* Todos os `.yml` de configuração do `docker-compose` foram atualizads e movidas para seus respectivos contextos no diretório `docker`;
+* Todos os `.yml` de configuração do `docker-compose` foram atualizados e movidos para seus respectivos contextos no diretório `docker`;
 * `ej-server` agora possui a seguinte herança de imagens Docker:
 
     1. `ej-server:base`: Possui todas as dependências definidas em `requirements/base.txt` e todos os scripts definidos em `docker/base/script` (ex: `runserver.sh`, `gunicorn.sh`, `test.sh`, `run_celery.sh`, etc) na raíz do docker (`/`);
