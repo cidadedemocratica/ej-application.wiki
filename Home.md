@@ -38,12 +38,12 @@ sudo docker-compose -f docker/local/start.yml up -d
 ### Atualizações nos _Scripts_
 
 1. Confirme o desejo de modificação com o time de desenvolvimento, visto que as atualizações irão perpetuar em todos os ambientes quando estes forem atualizados;
-1. Garanta que esteja na última versão da _branch_ `build`:
+1. Garanta que esteja na última versão da _branch_ `base`:
 
     ```bash
     git fetch origin
-    git checkout build
-    git pull origin build
+    git checkout base
+    git pull origin base
     ```
 1. Crie o commit com a mudança no _script_;
 1. Opte por testar o(s) _script_(s) atualizando localmente as imagens que este(s) _script_(s) são utilizados. Exemplo: Alterei o _script_ `runserver.sh` e ele utilizado no ambiente local, portanto:
@@ -53,17 +53,17 @@ sudo docker-compose -f docker/local/start.yml up -d
     sudo docker-compose -f docker/base/test.build.yml build
     sudo docker-compose -f docker/local/start.yml up
     ```
-1. Dê _push_ na _branch_ `build` com a modificação.
+1. Dê _push_ na _branch_ `base` com a modificação.
 
 ### Atualizações no `requirements/base.txt`
 
 1. Confirme o desejo de modificação com o time de desenvolvimento, visto que as atualizações irão perpetuar em todos os ambientes quando estes forem atualizados;
-1. Garanta que esteja na última versão da _branch_ `build`:
+1. Garanta que esteja na última versão da _branch_ `base`:
 
     ```bash
     git fetch origin
-    git checkout build
-    git pull origin build
+    git checkout base
+    git pull origin base
     ```
 1. Crie o commit com a mudança nas dependências;
 1. Verifique a instalação da(s) nova(s) dependência(s):
@@ -71,17 +71,17 @@ sudo docker-compose -f docker/local/start.yml up -d
     ```bash
     sudo docker-compose -f docker/base/base.build.yml build
     ```
-1. Dê _push_ na _branch_ `build` com a modificação.
+1. Dê _push_ na _branch_ `base` com a modificação.
 
 ### Atualizações no `requirementes/test.txt`
 
 1. Confirme o desejo de modificação com o time de desenvolvimento, visto que as atualizações irão perpetuar em todos os ambientes locais quando estes forem atualizados;
-1. Garanta que esteja na última versão da _branch_ `build_test`:
+1. Garanta que esteja na última versão da _branch_ `base_test`:
 
     ```bash
     git fetch origin
-    git checkout build_test
-    git pull origin build_test
+    git checkout base_test
+    git pull origin base_test
     ```
 1. Crie o commit com a mudança nas dependências;
 1. Verifique a instalação da(s) nova(s) dependência(s):
@@ -89,17 +89,17 @@ sudo docker-compose -f docker/local/start.yml up -d
     ```bash
     sudo docker-compose -f docker/base/test.build.yml build
     ```
-1. Dê _push_ na _branch_ `build_test` com a modificação.
+1. Dê _push_ na _branch_ `base_test` com a modificação.
 
 ### Atualizações no `requirementes/production.txt`
 
 1. Confirme o desejo de modificação com o time de desenvolvimento, visto que as atualizações irão perpetuar em todos os ambientes de produção/homologação quando estes forem atualizados;
-1. Garanta que esteja na última versão da _branch_ `build_production`:
+1. Garanta que esteja na última versão da _branch_ `base_production`:
 
     ```bash
     git fetch origin
-    git checkout build_production
-    git pull origin build_production
+    git checkout base_production
+    git pull origin base_production
     ```
 1. Crie o commit com a mudança nas dependências;
 1. Verifique a instalação da(s) nova(s) dependência(s):
@@ -107,4 +107,4 @@ sudo docker-compose -f docker/local/start.yml up -d
     ```bash
     sudo docker-compose -f docker/base/production.build.yml build
     ```
-1. Dê _push_ na _branch_ `build_production` com a modificação.
+1. Dê _push_ na _branch_ `base_production` com a modificação.
