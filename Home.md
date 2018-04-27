@@ -43,7 +43,7 @@
 1. Remova todas as imagens:
 
     ```bash
-    sudo docker rmi `sudo docker images -a -q`
+    sudo docker rmi -f `sudo docker images -a -q`
     ```
 1. Limpe as redes:
 
