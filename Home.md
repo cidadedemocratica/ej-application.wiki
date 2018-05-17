@@ -85,11 +85,11 @@ descrever o processo e colocar o link da entrega, prints etc
 #### Etapa 2 - Plataforma com gameficação (até 23/julho/2018)
 
 Sprint 1 - 30/abril a 14/maio  
-Sprint 2 - 14/maio a 28/maio 
-Sprint 3 - 28/maio a 11/junho  
-Sprint 4 - 11/junho a 25/junho  
-Sprint 5 - 25/junho a 9/julho  
-Sprint 6 - 9/julho a 23/julho  
+Sprint 2 - 14/maio a 28/maio  
+Sprint 3 - 28/maio a 11/junho    
+Sprint 4 - 11/junho a 25/junho    
+Sprint 5 - 25/junho a 9/julho    
+Sprint 6 - 9/julho a 23/julho    
 
 
 
