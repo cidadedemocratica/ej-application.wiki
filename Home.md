@@ -21,7 +21,7 @@ Sprint 1 - 30/april to 14/may
 Sprint 2 - 14/may to 28/may  
 Sprint 3 - 28/may to 11/june  
 
-### Stage 2 - Gameficated platform
+### Stage 2 - Gameficated platform (until 23/july)
 
 Sprint 1 - 11/june to 25/june  
 Sprint 2 - 25/june to 9/july  
