@@ -40,7 +40,7 @@
 
 
 ### Issues de diagnóstico:  
-#274 Acessibilidade  
+#172 Acessibilidade  
 #281 Defeitos de aplicação generico  
 #282 Defeitos de aplicação CPA  
 
