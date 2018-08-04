@@ -1,5 +1,5 @@
 ### Issues de front/design:  
-#286 Bug do alto contraste
+#286 Bug do alto contraste  
 #271 Ajustes no perfil CPA  
 #267 Ajustes das telas de criação e edição de conversa  
 #258 Jornada CPA  
