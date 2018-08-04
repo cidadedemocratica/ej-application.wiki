@@ -1,13 +1,13 @@
-Issues de front/design:
-#286 Bug do alto contraste
-#267 Ajustes das telas de criação e edição de conversa
-#258 Jornada CPA
-#273 Troca de icone de perfil CPA
-#162 Usabilidade estereótipos e clusteres
-#217 Assets no tema e fragments
-#101 Home comercial do EJ Generico
-#280 Estilos no django admin
-#121 Conversas favoritas
+# Issues de front/design:  
+#286 Bug do alto contraste  
+#267 Ajustes das telas de criação e edição de conversa  
+#258 Jornada CPA  
+#273 Troca de icone de perfil CPA  
+#162 Usabilidade estereótipos e clusteres  
+#217 Assets no tema e fragments  
+#101 Home comercial do EJ Generico  
+#280 Estilos no django admin  
+#121 Conversas favoritas  
 
 
 Issues de back:
