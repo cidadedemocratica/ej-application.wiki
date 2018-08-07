@@ -2,7 +2,7 @@
 [#286 Bug do alto contraste](https://github.com/ejplatform/ej-server/issues/286)  -> Lucas  
 [#271 Ajustes no perfil CPA](https://github.com/ejplatform/ej-server/issues/271)  -> Gabi  
 [#267 Ajustes das telas de criação e edição de conversa](https://github.com/ejplatform/ej-server/issues/267)  -> Luiza/Caio/Leandro   
-[#258 Jornada CPA](https://github.com/ejplatform/ej-server/issues/258)  ->  Heloise
+[#258 Jornada CPA](https://github.com/ejplatform/ej-server/issues/258)  -> Heloise  
 [#273 Troca de icone de perfil CPA](https://github.com/ejplatform/ej-server/issues/273) ->  
 [#162 Usabilidade estereótipos e clusteres](https://github.com/ejplatform/ej-server/issues/162)  ->  Luiza/Caio/Leandro  
 [#217 Assets no tema e fragments](https://github.com/ejplatform/ej-server/issues/217) -> Lucas  
