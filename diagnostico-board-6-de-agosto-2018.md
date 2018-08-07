@@ -1,14 +1,14 @@
 ### Issues de front/design:  
-#286 Bug do alto contraste  
-#271 Ajustes no perfil CPA  
-#267 Ajustes das telas de criação e edição de conversa  
-#258 Jornada CPA  
-#273 Troca de icone de perfil CPA  
-#162 Usabilidade estereótipos e clusteres  
-#217 Assets no tema e fragments  
-#101 Home comercial do EJ Generico  
-#280 Estilos no django admin  
-#121 Conversas favoritas  
+[#286 Bug do alto contraste](https://github.com/ejplatform/ej-server/issues/286)  -> Lucas  
+[#271 Ajustes no perfil CPA](https://github.com/ejplatform/ej-server/issues/271)  -> Gabi  
+[#267 Ajustes das telas de criação e edição de conversa](https://github.com/ejplatform/ej-server/issues/267)  ->   
+[#258 Jornada CPA](https://github.com/ejplatform/ej-server/issues/258)  ->  
+[#273 Troca de icone de perfil CPA](https://github.com/ejplatform/ej-server/issues/273) ->  
+[#162 Usabilidade estereótipos e clusteres](https://github.com/ejplatform/ej-server/issues/162)  ->  
+[#217 Assets no tema e fragments](https://github.com/ejplatform/ej-server/issues/217) -> Lucas  
+[#101 Home comercial do EJ Generico](https://github.com/ejplatform/ej-server/issues/101) -> Caio    
+[#280 Estilos no django admin](https://github.com/ejplatform/ej-server/issues/280) -> Lucas  
+[#121 Conversas favoritas](https://github.com/ejplatform/ej-server/issues/121) -> Leandro  
 
 
 ### Issues de back:
