@@ -46,3 +46,20 @@ Nesse projeto adotamos a política dos pull requests tempestivos e permanentes, 
 
 O autor do pull request deve assignar o grupo de revisão: https://github.com/orgs/ejplatform/teams/revision
 
+### Exceções: commits que podem ser feitos diretamente na master
+- Fix de conteúdo e css (não arquiteturais)
+- Tradução
+- Cobertura de teste
+- Atualizar assets
+
+## Release cycle
+O EJ vai ter como meta um release mensal. Então o nosso release cycle é de 4 semanas, sendo 3 semanas para desenvolvimento das features e validação dos PRs de produto (os que são submetidos da develop pra master) e a última semana do mês para a definição do release candidate a partir dos PRs incluidos na master.
+
+### Trabalho no board e validações de UX
+O board segue no mesmo lugar: https://github.com/ejplatform/ej-server/projects/1?fullscreen=true
+Ele já está automatizado para carregar as issues fechadas pra coluna de staging. A coluna de staging é onde acontecem as validações de ux das features. Uma vez validadas, o grupo de ux transporta pra done.
+
+### Validações de produto
+As validações de produto acontecem motivadas pelos PRs do develop para a master. Sempre que um revisor fizer o merge dos PRs vindos das branches de issue pra develop, gera um PR correspondente pra master, acionando a validação de produto, focada na release.
+
+
