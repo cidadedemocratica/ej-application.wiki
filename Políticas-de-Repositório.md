@@ -24,7 +24,7 @@ Desta forma nenhum commit deve ser efetuado diretamente nestas branchs. As alter
 A imagem a seguir, ilustra como deve ser a organização das branchs e os eventos de criação e merge de acordo com o [Git Flow](https://leanpub.com/git-flow/read).
 [[https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png]]
 
-Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcionalidade ser concluída, deve ser submetido um pull request antes do merge da mesma. O pull request deve ser conferido por um membro da equipe e se estiver em conformidade, então o pull request é aceito. 
+Como pode ser visto, após a etapa de desenvolvimento em uma branch de funcionalidade ser concluída, deve ser submetido um pull request em caso de alguma revisão ou merge da mesma. O pull request deve ser conferido por um membro da equipe e se estiver em conformidade, então o pull request é aceito. 
 
 ## Padrão para criação e uso das branches
 Deve-se criar novas branches para trabalho em seguindo padrão [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html). Estas devem ser criadas a partir da branch __develop__, e devem seguir a nomenclatura padrão abaixo, redigidas no idioma inglês. 
@@ -32,3 +32,11 @@ Deve-se criar novas branches para trabalho em seguindo padrão [GitFlow](https:/
 O código das branchs deve estar sincronizado com alguma Issue do repositório, sendo então o nome padrão para as branchs no formato:  
 __i401_validate_username__  
 __i397_create_cluster_group__
+
+## Automatização de Fechamento de Issue
+Caso termine sua funcionalidade e deseje fechar a Issue automaticamente é possivel através das palavras chaves na descrição do commit ou pull request:  
+`resolves: #numeroDaIssue`  
+Em caso de múltiplas issues é necessário replicar o comando:  
+`resolves: #numeroDaIssue`  
+`resolves: #numeroDaIssue2`  
+`resolves: #numeroDaIssue3`  
