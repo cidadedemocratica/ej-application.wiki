@@ -46,7 +46,7 @@ Nesse projeto adotamos a política dos pull requests tempestivos e permanentes, 
 
 O autor do pull request deve assignar o grupo de revisão: https://github.com/orgs/ejplatform/teams/revision
 
-### Exceções: commits que podem ser feitos diretamente na master
+### Exceções: commits que podem ser feitos diretamente na devel
 - Fix de conteúdo e css (não arquiteturais)
 - Tradução
 - Cobertura de teste
