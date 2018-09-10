@@ -15,23 +15,12 @@ We are currently working on a generic version of EJplatform (for general organiz
 * [Article about the profiles (portuguese)](https://medium.com/cidades-democr%C3%A1ticas/como-o-empurrando-juntos-vai-funcionar-entenda-os-perfis-que-criamos-40743ee33150#.c6eglos91)
 * Madrid documents [1](https://docs.google.com/document/d/1ldyrYyHROqBMy_5T7_aTFKECN7iqweBZkW7QwBhl29w) [2](https://docs.google.com/document/d/1bkU5b4iT4voVyu4V1NoY1L_zV7963sjcxbPO4hRSUWs) [3](https://docs.google.com/document/d/1AH8frKTRIO9vH8KZe4X-Z3UQ8hu8YDXMYqVV612H8ec)
 
-### Stage 1 - Generic MVP (until 11/junho)
+### Stage 1 - Generic MVP (until 03/september)
 
-Sprint 1 - 30/april to 14/may  
-Sprint 2 - 14/may to 28/may  
-Sprint 3 - 28/may to 11/june  
-
-### Stage 2 - Gameficated platform (until 23/july)
-
-Sprint 1 - 11/june to 25/june  
-Sprint 2 - 25/june to 9/july  
-Sprint 3 - 9/july to 23/july  
+### Stage 2 - Gameficated platform (until 03/october)
 
 ### Stage 3 - (to be defined)
 
-Sprint 1 - 23/july to 6/august  
-Sprint 2 - 6/august to 20/august  
-Sprint 3 - 20/august to 3/september  
 
 ## EJ para crianças e adolescentes (for children and teenager) (português)
 
@@ -70,26 +59,9 @@ Sprint 3 - 20/august to 3/september
 
 #### Etapa 0 - Montagem da equipe (de 05/fev até 05/março/2018)  
 
-descrever o processo  
+#### Etapa 1 - MVP Plataforma Virtual de Participação de Adolescentes (até 30/april/2018)
 
+#### Etapa 2 - Aprimoramento da interface do EJ CPA + Rocket (PVPA) (até 03/setptember/2018)
 
-#### Etapa 1 - MVP Plataforma Virtual de Participação de Adolescentes (até 30/abril/2018)
-
-Sprint 1 - 05/mar a 19/mar  
-Sprint 2 - 19/mar a 02/abril  
-Sprint 3 - 02/abril a 16/abril  
-Srpint 4 - 16/abril a 30/abril  
-
-descrever o processo e colocar o link da entrega, prints etc
-
-#### Etapa 2 - Aprimoramento da interface do EJ CPA + Rocket (PVPA) (até 11/junho/2018)
-
-Sprint 1 - 30/abril a 14/maio  
-Sprint 2 - 14/maio a 28/maio  
-Sprint 3 - 28/maio a 11/junho   
-
-#### Etapa 3 - Plataforma com gameficação (até 23/julho/2018)
+#### Etapa 3 - Plataforma com gameficação (até 03/october/2018)
  
-Sprint 1 - 11/junho a 25/junho    
-Sprint 2 - 25/junho a 9/julho    
-Sprint 3 - 9/julho a 23/julho    
