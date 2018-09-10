@@ -9,12 +9,12 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 ## Frentes:
 
-### Documentação e Componentização do front - Valessio/Caio/Heloise(comp)/Luiza(desk)
-### Jornada de usuario/profile (registro, login, reset de senha etc) - Gabriela/Lucas
-### Notificações/gamificação - Bruna/Fabiola/Leandro/Leo/Heloise
-### Conversations/board - Matheus/Rafael
-### Pipelines/ops - Pablo/Rodrigo/Diniz
-### ML - Fabio/Alexandre
+- Documentação e Componentização do front - Valessio/Caio/Heloise(comp)/Luiza(desk)
+- Jornada de usuario/profile (registro, login, reset de senha etc) - Gabriela/Lucas
+- Notificações/gamificação - Bruna/Fabiola/Leandro/Leo/Heloise
+- Conversations/board - Matheus/Rafael
+- Pipelines/ops - Pablo/Rodrigo/Diniz
+- ML - Fabio/Alexandre
 
 
 
