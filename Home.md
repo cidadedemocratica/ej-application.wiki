@@ -5,7 +5,10 @@ This is the EJ Platform main repository. EJ is the short for "Empurrando Juntos"
 We are currently working on a generic version of EJplatform (for general organizations and local governments) and an specific application for children and teenager public policies.
 
 
-# Teams organization
+## Políticas de repositório: [Políticas de repositório](https://github.com/ejplatform/ej-server/wiki/Pol%C3%ADticas-de-Reposit%C3%B3rio)
+
+
+## Teams organization
 
 ## Frentes:
 
