@@ -4,6 +4,22 @@ This is the EJ Platform main repository. EJ is the short for "Empurrando Juntos"
 
 We are currently working on a generic version of EJplatform (for general organizations and local governments) and an specific application for children and teenager public policies.
 
+
+# Teams organization
+
+## Frentes:
+
+### Documentação e Componentização do front - Valessio/Caio/Heloise(comp)/Luiza(desk)
+### Jornada de usuario/profile (registro, login, reset de senha etc) - Gabriela/Lucas
+### Notificações/gamificação - Bruna/Fabiola/Leandro/Leo/Heloise
+### Conversations/board - Matheus/Rafael
+### Pipelines/ops - Pablo/Rodrigo/Diniz
+### ML - Fabio/Alexandre
+
+
+
+
+
 ## EJ Generic platform (english)
 
 * **ME-1**: Provide a participation and opinions collection tool to be used from organizations and governments
