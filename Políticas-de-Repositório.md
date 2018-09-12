@@ -51,6 +51,7 @@ O autor do pull request deve assignar o grupo de revisão: https://github.com/or
 - Tradução
 - Cobertura de teste
 - Atualizar assets
+- Commits de melhoramentos/bugfix de pipeline (que precisam ser commitados na branch do pipeline)
 
 ## Release cycle
 O EJ vai ter como meta um release mensal. Então o nosso release cycle é de 4 semanas, sendo 3 semanas para desenvolvimento das features e validação dos PRs de produto (os que são submetidos da develop pra master) e a última semana do mês para a definição do release candidate a partir dos PRs incluidos na master.
