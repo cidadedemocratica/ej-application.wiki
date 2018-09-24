@@ -1,5 +1,17 @@
 # Criando um cadastro e começando a usar
 
+## Como faço para criar minha conta?
+
+Para criar uma conta, acesse **www.DominioEJ-fixme.org/register/** 
+
+* Informe seu nome conforme deseja que apareça nas conversas, um endereço de email válido, uma senha e logo após repita a mesma senha e clique em **Registre agora!** ou clique em Entrar com algum perfil de rede social compatível com a nossa plataforma.
+
+> Se você se cadastrar com o email, insira seu endereço de email corretamente e escolha um endereço de email ao qual somente você tenha acesso. Se você sair e se esquecer da senha, precisará acessar seu email para recuperar a sua conta.
+
+## Editando perfil
+
+* https://www.ejplatform.org/profile/
+
 ## Soluções para problemas de login ou cadastro
 
 # Como participar ou iniciar uma conversar?
