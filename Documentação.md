@@ -38,7 +38,17 @@ A documentação tem como base duas raízes, sendo uma focada para usuários da 
 - Conheça os recursos de Acessibilidade da plataforma
 - Reportando um problema técnico
 
-### Guia de Desenvolvimento
+### Guia de Desenvolvimento  (em organização)
 * [Início rápido](https://github.com/ejplatform/ej-server/blob/develop/README.rst)
 * [Contribuindo](https://github.com/ejplatform/ej-server/blob/develop/CONTRIBUTING.rst)
+* Criar as guidelines para contribuição de código no EJ  [#407](https://github.com/ejplatform/ej-server/issues/407)
+* Organizar a documentação de deploy [#285](https://github.com/ejplatform/ej-server/issues/285)
+* #174 Documentação boogie
+* #220 Guia de aplicação do tema
+* #234 Documentação da customização do rocket
+* #40 Inv tasks das alterações do rocket
+* #166 Estimativa do consumo de infra do EJ
+* #170 Readthedocs
+* #168 Repositório da documentação
+* #171 Estilos no sphinx
 
