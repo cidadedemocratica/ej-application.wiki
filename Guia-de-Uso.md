@@ -1,0 +1,51 @@
+# Criando um cadastro e começando a usar
+
+## Soluções para problemas de login ou cadastro
+
+# Como participar ou iniciar uma conversar?
+
+## Como faço para participar de uma conversa?
+
+### Não consigo criar uma conversa??
+
+## Como faço para sair de uma conversa?
+
+### Desativar/excluir uma conversa??
+
+## O que acontece quando não voto em uma conversa?
+
+## Conversas públicas (do ambiente) / favoritas / board específico
+
+## Criando um quadro (titulo 50 caracteres?)
+
+# ?? Sistema de busca na plataforma ??
+
+## Como faço para encontrar novas conversas quais eu possa ter interesse?
+
+## Como faço para pesquisar por uma conversa ou comentário?
+
+# Como seguir ou compartilhar uma conversa?
+
+## Posso compartilhar minhas conversas em outras redes ou por email?
+
+# Conheça os recursos para Gerenciamento das Conversas
+
+## ?? Quais recursos existem para administradoras ??
+
+# Como funciona o sistema de votação?
+
+## De quantas conversas eu posso participar ou votar?
+
+# Denunciando uma conversa ou perfil
+
+# Sugestões para participar de uma conversa
+
+# Saiba mais sobre sua privacidade e termos de uso
+
+## Como faço para escolher sobre o que e como sou notificado?
+
+##  Posso ver quem votou em minha conversa?
+
+# Conheça os recursos de Acessibilidade da plataforma
+
+# Reportando um problema técnico
