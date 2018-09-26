@@ -10,7 +10,13 @@ Para criar uma conta, acesse **www.DominioEJ-fixme.org/register/**
 
 ## Editando perfil
 
-* https://www.ejplatform.org/profile/
+Para editar ou completar seu perfil, acesse **www.DominioEJ-fixme.org/profile/** 
+
+* Clique em "Editar Perfil", preencha ou atualize o formulário com seus dados. _As informações do seu perfil são privadas_ para os outros usuários, elas são opcionais e colaborar com o preenchimento correto vai melhorar sua experiência em nossa plataforma e colaborar com o nosso sistema de inteligência artificial.
+
+ - Conheça nosso termo de uso e privacidade.
+ - Conheça nosso sistema de inteligência artificial.
+
 
 ## Soluções para problemas de login ou cadastro
 
