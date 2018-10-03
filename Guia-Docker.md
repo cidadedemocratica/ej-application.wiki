@@ -1,10 +1,7 @@
 # Guia de Uso de Docker do `ejplatform`
 
-## Resumo das mudanças
-
-* O diretório `compose` foi atualizado e substituido para `docker`;
-* Todos os `.yml` de configuração do `docker-compose` foram atualizados e movidos para seus respectivos contextos no diretório `docker`;
-* `ej-server` agora possui a seguinte herança de imagens Docker:
+## Estrutura EJ Docker:
+* `ej-server` possui a seguinte herança de imagens Docker:
 
     1. `ej-server:base`: Possui todas as dependências definidas em `requirements/base.txt` e todos os scripts definidos em `docker/base/script` (ex: `runserver.sh`, `gunicorn.sh`, `test.sh`, `run_celery.sh`, etc) na raíz do docker (`/`);
 
@@ -17,92 +14,6 @@
             1. `ej-server:latest`: Além dos recursos de `ej-server:base-production`, possui o ambiente de produção devidamente configurado;
 
                 1. `ej-nginx:latest`: Copia os arquivos estáticos de `ej-server:latest` para seu ambiente nginx.
-
-
-## _Cleanup_
-
-### _Full Cleanup_
-
-**ALERTA! Isso irá limpar TUDO que tange aos serviços Docker! Faça apenas se tiver CERTEZA de que tudo que possui de Docker ( incluindo de outros sistemas ) é dispensável!**
-
-1. Pare todos os _containers_:
-
-    ```bash
-    sudo docker stop `sudo docker ps -a -q`
-    ```
-1. Remova todos os _containers_:
-
-    ```bash
-    sudo docker rm `sudo docker ps -a -q`
-    ```
-1. Remova todas as imagens _dangling_:
-
-    ```bash
-    sudo docker rmi `sudo docker images -a -q -f "dangling=true"`
-    ```
-1. Remova todas as imagens:
-
-    ```bash
-    sudo docker rmi -f `sudo docker images -a -q`
-    ```
-1. Limpe as redes:
-
-    ```bash
-    sudo docker network prune
-    ```
-1. Limpe os volumes:
-
-    ```bash
-    sudo docker volume prune
-    ```
-
-### Através de Investigação
-
-1. Liste os _containers_:
-
-    ```bash
-    sudo docker ps
-    ```
-1. Pare todos os _containers_ do `ejplatform`:
-
-    ```bash
-    sudo docker stop <CONTAINER ID>
-    ```
-1. Remova todos os _containers_ do `ejplatform`:
-
-    ```bash
-    sudo docker rm <CONTAINER ID>
-    ```
-1. Liste as imagens:
-
-    ```bash
-    sudo docker images
-    ```
-1. Remova todas as imagens do `ejplatform`:
-
-    ```bash
-    sudo docker rmi <IMAGE ID>
-    ```
-1. Liste as redes:
-
-    ```bash
-    sudo docker network ls
-    ```
-1. Remova todas as redes do `ejplatform`:
-
-    ```bash
-    sudo docker network rm <NETWORK ID>
-    ```
-1. Liste os volumes:
-
-    ```bash
-    sudo docker volume ls
-    ```
-1. Remova todos os volumes do `ejplatform`:
-
-    ```bash
-    sudo docker volume rm <VOLUME NAME>
-    ```
 
 ## Ambiente Local
 
@@ -151,3 +62,73 @@ sudo docker-compose exec web inv sass -t cpa
 # Ou
 sudo docker-compose exec web inv sass -t default
 ```
+###
+
+## _Docker Cleanup_
+
+### _Full Cleanup_
+
+**ALERTA! Isso irá limpar TUDO que tange aos serviços Docker! Faça apenas se tiver CERTEZA de que tudo que possui de Docker ( incluindo de outros sistemas ) é dispensável!**
+
+```bash
+    # Parar todos os containeres rodando:
+    sudo docker stop `sudo docker ps -a -q`
+    # Remover todos os containeres parados:
+    sudo docker rm `sudo docker ps -a -q`
+    # Remover todas as imagens _dangling_:
+    sudo docker rmi `sudo docker images -a -q -f "dangling=true"`
+    # Remover todas as imagens docker:
+    sudo docker rmi -f `sudo docker images -a -q`
+    # Remover todas as redes docker não mais utilizadas
+    sudo docker network prune
+    # Remover todos os volumes docker não utilizados
+    sudo docker volume prune
+```
+
+### Através de Investigação
+
+1. Liste os _containers_:
+
+    ```bash
+    sudo docker ps
+    ```
+1. Pare todos os _containers_ do `ejplatform`:
+
+    ```bash
+    sudo docker stop <CONTAINER ID>
+    ```
+1. Remova todos os _containers_ do `ejplatform`:
+
+    ```bash
+    sudo docker rm <CONTAINER ID>
+    ```
+1. Liste as imagens:
+
+    ```bash
+    sudo docker images
+    ```
+1. Remova todas as imagens do `ejplatform`:
+
+    ```bash
+    sudo docker rmi <IMAGE ID>
+    ```
+1. Liste as redes:
+
+    ```bash
+    sudo docker network ls
+    ```
+1. Remova todas as redes do `ejplatform`:
+
+    ```bash
+    sudo docker network rm <NETWORK ID>
+    ```
+1. Liste os volumes:
+
+    ```bash
+    sudo docker volume ls
+    ```
+1. Remova todos os volumes do `ejplatform`:
+
+    ```bash
+    sudo docker volume rm <VOLUME NAME>
+    ```
