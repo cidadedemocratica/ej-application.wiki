@@ -138,3 +138,16 @@ sudo docker-compose up
 # Então execute a tarefa do invoke no container web
 sudo docker-compose exec web inv db-fake
 ```
+
+### Trocar para o Tema CPA
+O EJ atualmente tem dois temas, o default e o CPA. Para trocar é necessário que o sistema compile os arquivos scss do novo tema e substitua os css anteriores. Para isto basta indicar qual o tema desejado no comando:
+```bash
+# Os containeres devem estar rodando
+sudo docker-compose up
+# Abra outro terminal ou utilize a flag -d após o comando up 
+
+# Com o projeto rodando podemos recompilar os scss
+sudo docker-compose exec web inv sass -t cpa
+# Ou
+sudo docker-compose exec web inv sass -t default
+```
