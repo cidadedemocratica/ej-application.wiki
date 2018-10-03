@@ -87,48 +87,33 @@ sudo docker-compose exec web inv sass -t default
 
 ### Através de Investigação
 
-1. Liste os _containers_:
+Caso não possa fazer o Full clean up, pode procurar e eliminar apenas as informações do EJ de seu sistema docker a cada passo.
 
-    ```bash
-    sudo docker ps
-    ```
-1. Pare todos os _containers_ do `ejplatform`:
+```bash
+    #Listar todos os containeres    
+    sudo docker ps  
 
-    ```bash
-    sudo docker stop <CONTAINER ID>
-    ```
-1. Remova todos os _containers_ do `ejplatform`:
+    # Procure e pare todos os containeres ejplatform
+    sudo docker stop <CONTAINER ID>  
 
-    ```bash
+    # Remova os containeres ejplatform
     sudo docker rm <CONTAINER ID>
-    ```
-1. Liste as imagens:
-
-    ```bash
+    
+    # Liste todas as imagens
     sudo docker images
-    ```
-1. Remova todas as imagens do `ejplatform`:
-
-    ```bash
+    
+    # Remova todas as imagens ejplatform
     sudo docker rmi <IMAGE ID>
-    ```
-1. Liste as redes:
 
-    ```bash
+    # Liste todas as networks
     sudo docker network ls
-    ```
-1. Remova todas as redes do `ejplatform`:
 
-    ```bash
+    # Remova as networks ejplatform
     sudo docker network rm <NETWORK ID>
-    ```
-1. Liste os volumes:
 
-    ```bash
+    # Liste os volumes existentes
     sudo docker volume ls
-    ```
-1. Remova todos os volumes do `ejplatform`:
 
-    ```bash
+    # Remova os volumes ejplatform
     sudo docker volume rm <VOLUME NAME>
-    ```
+```
