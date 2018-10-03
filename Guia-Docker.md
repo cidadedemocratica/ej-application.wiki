@@ -111,9 +111,9 @@ O ambiente de desenvolvimento é o padrão da aplicação EJ, então para inicia
 ```bash
 sudo docker-compose up
 ```
-Isso executará o docker-compose.yml da aplicação que é o responsável pelo ambiente de desenvolvimento. 
+Isso executará o docker-compose.yml da aplicação que utiliza a imagem Dockerfile e é a responsável pelo ambiente de desenvolvimento.
 
-Para executar um ambiente de produção temos um docker-compose específico para isso. 
+Para executar um ambiente de produção temos um docker-compose específico para isso que utiliza o Dockerfile.deploy. 
 ```bash
 # Preencha o arquivo ./env/deploy.env
 sudo docker-compose -f docker-compose.production.yml
@@ -127,3 +127,14 @@ sudo docker-compose down
 sudo docker volume prune
 ```
 *** Atenção: Isso irá apagar todos os bancos de dados que estejam parados em seu ambiente docker, caso deseje apagar apenas os volumes do EJ, utilize "sudo docker volume rm <VOLUME NAME>".
+
+### Initicializar o banco de dados com dados falsos
+
+```bash
+# Os containeres devem estar rodando
+sudo docker-compose up
+# Abra outro terminal ou utilize a flag -d após o comando up
+
+# Então execute a tarefa do invoke no container web
+sudo docker-compose exec web inv db-fake
+```
