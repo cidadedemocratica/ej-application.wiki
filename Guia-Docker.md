@@ -39,7 +39,7 @@ sudo docker volume prune
 ```
 *** Atenção: Isso irá apagar todos os bancos de dados que estejam parados em seu ambiente docker, caso deseje apagar apenas os volumes do EJ, utilize "sudo docker volume rm <VOLUME NAME>".
 
-### Initicializar o banco de dados com dados falsos
+### Inicializar o banco de dados com dados falsos
 
 ```bash
 # Os containeres devem estar rodando
