@@ -1,7 +1,12 @@
 _Esse documento é referente ao mapeamento e organização da documentação do projeto. Contém: proposta da arquitetura da documentação, anotações e links._
 
 ## Arquitetura da documentação
-A documentação tem como base duas raízes, sendo uma focada para usuários da plataforma (sejam administradores ou não) e outra focada no Desenvolvimento, com orientações técnicas e para colaboração da comunidade.  Uma proposta de como será renderizada no sistema esta na issue #168  e o acesso a versão atual é através da url http://localhost:8000/docs
+A documentação tem como base duas raízes, sendo uma focada para usuários da plataforma (sejam administradores ou não) e outra focada no Desenvolvimento, com orientações técnicas e para colaboração da comunidade. 
+
+* Para ambos, a documentação final fica disponível para navegação em http://localhost:8000/docs
+* O layout da home esta em https://invis.io/S2O0MT3NBYA e com toggle aberto https://invis.io/CXO2AR58WMS
+
+Logo abaixo você encontra uma estrutura inicial para nossa documentação do projeto, ainda esta pendente organizar a parte de Desenvolvimento. Na parte do Guia de Uso, estamos unindo esforços para escrever, revisar _(entende-se por realizar o procedimento descrito em uma documentação, não somente a parte da qualidade de escrita)_ e traduzir.
 
 ### User Guide / Guia de Uso - [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user.rst) - [pt_BR](https://github.com/ejplatform/ej-server/blob/develop/docs/i18n/pt-br/user.rst)
 * [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user-start.rst) -
