@@ -3,7 +3,7 @@ _Esse documento é referente ao mapeamento e organização da documentação do 
 ## Arquitetura da documentação
 A documentação tem como base duas raízes, sendo uma focada para usuários da plataforma (sejam administradores ou não) e outra focada no Desenvolvimento, com orientações técnicas e para colaboração da comunidade.  Uma proposta de como será renderizada no sistema esta na issue #168  e o acesso a versão atual é através da url http://localhost:8000/docs
 
-### [Guia de Uso](https://github.com/ejplatform/ej-server/wiki/Guia-de-Uso) - [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user.rst) - [pt_BR](https://github.com/ejplatform/ej-server/blob/develop/docs/i18n/pt-br/user.rst)
+### User Guide / Guia de Uso - [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user.rst) - [pt_BR](https://github.com/ejplatform/ej-server/blob/develop/docs/i18n/pt-br/user.rst)
 * [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user-start.rst) -
 [pt_BR](https://github.com/ejplatform/ej-server/blob/develop/docs/i18n/pt-br/user-start.rst) - Criando um cadastro e começando a usar
 * [en](https://github.com/ejplatform/ej-server/blob/develop/docs/user-conversation.rst) - 
