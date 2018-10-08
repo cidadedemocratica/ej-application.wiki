@@ -46,6 +46,10 @@ Nesse projeto adotamos a política dos pull requests tempestivos e permanentes, 
 
 O autor do pull request deve assignar o grupo de revisão: https://github.com/orgs/ejplatform/teams/revision
 
+### Conflitos nos Pull-requests
+
+A branch do PR deve estar sempre atualizado com a branch de desenvolvimento (develop) em caso de conflitos, deve-se realizar um rebase na branch com a develop
+
 ### Exceções: commits que podem ser feitos diretamente na devel
 - Fix de conteúdo e css (não arquiteturais)
 - Tradução
