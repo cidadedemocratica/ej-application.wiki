@@ -42,7 +42,7 @@ Em caso de múltiplas issues é necessário replicar o comando:
 `resolves: #numeroDaIssue3`  
 
 ## Pull-requests tempestivos e permanentes
-Nesse projeto adotamos a política dos pull requests tempestivos e permanentes, ou seja, a partir do primeiro commit deve ser criado o pull request de merge da branch da issue com a develop. Esse pull request é, portanto, tempestivo - criado no primeiro commit - e permanente - permanece aberto enquanto o trabalho da issue estiver sendo executado.
+Nesse projeto adotamos a política dos pull requests tempestivos e permanentes, ou seja, a partir do primeiro commit deve ser criado o pull request de merge da branch da issue com a develop. Esse pull request é, portanto, tempestivo - criado no primeiro commit - e permanente - permanece aberto enquanto o trabalho da issue estiver sendo executado. Além disso, sugere-se, para alterações no frontend, o envio também de prints ou gifs que ajudem a entender o trabalho realizado.
 
 O autor do pull request deve assignar o grupo de revisão: https://github.com/orgs/ejplatform/teams/revision
 
