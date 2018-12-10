@@ -27,8 +27,20 @@ Logo abaixo você encontra uma estrutura inicial para nossa documentação do pr
 [pt_BR](https://github.com/ejplatform/ej-server/blob/develop/docs/i18n/pt-br/user-accessibility.rst) - Conheça os recursos de Acessibilidade da plataforma
 
 ### Guia de Desenvolvimento  (em organização)
-* [Início rápido](https://github.com/ejplatform/ej-server/blob/develop/README.rst)
-* [Contribuindo](https://github.com/ejplatform/ej-server/blob/develop/CONTRIBUTING.rst)
+* [Quick Start](https://github.com/ejplatform/ej-server/blob/develop/README.rst)
+* [Contribuindo](https://github.com/ejplatform/ej-server/blob/develop/CONTRIBUTING.rst) 
+* Architecture Overview
+* Preparing the Development Environment
+* Design Guide
+* Devel Community
+* Integrations
+* Best Practices
+* Repositório de código
+* Collaborating with documentation
+* Internationalization
+
+
+### Demandas ou documentação legado
 * Criar as guidelines para contribuição de código no EJ  [#407](https://github.com/ejplatform/ej-server/issues/407)
 * Organizar a documentação de deploy [#285](https://github.com/ejplatform/ej-server/issues/285)
 * #174 Documentação boogie
@@ -39,4 +51,3 @@ Logo abaixo você encontra uma estrutura inicial para nossa documentação do pr
 * #170 Readthedocs
 * #168 Repositório da documentação
 * #171 Estilos no sphinx
-
