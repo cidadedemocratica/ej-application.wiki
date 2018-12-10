@@ -5,6 +5,7 @@ A documentação tem como base duas raízes, sendo uma focada para usuários da 
 
 * Para ambos, a documentação final fica disponível para navegação em http://localhost:8000/docs
 * O layout da home esta em https://invis.io/S2O0MT3NBYA e com toggle aberto https://invis.io/CXO2AR58WMS
+* Estilo de formatação para escrever a documentação em RST -> https://documentation-style-guide-sphinx.readthedocs.io/en/latest/_sources/style-guide.txt
 
 Logo abaixo você encontra uma estrutura inicial para nossa documentação do projeto, ainda esta pendente organizar a parte de Desenvolvimento. Na parte do Guia de Uso, estamos unindo esforços para escrever, revisar _(entende-se por realizar o procedimento descrito em uma documentação, não somente a parte da qualidade de escrita)_ e traduzir.
 
